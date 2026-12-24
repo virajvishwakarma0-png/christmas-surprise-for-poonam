@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>Merry Christmas, Poonam 🎄</title>
+<style>
+:root{--rose:#e96f91;--deep:#a94466;--pink:#ffd5e0}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 15%,#fff 0,#fff4f7 40%,#f9e8ee 100%);color:#754454;font-family:Georgia,serif;overflow-x:hidden}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snow{position:absolute;top:-25px;color:white;text-shadow:0 0 8px #e9a9bc;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(30px,110vh,0) rotate(360deg)}}
+.twinkle{position:fixed;color:#e8a3b7;animation:twinkle 2s ease-in-out infinite alternate;pointer-events:none}
+@keyframes twinkle{from{opacity:.25;transform:scale(.7)}to{opacity:1;transform:scale(1.3)}}
+.wrap{position:relative;z-index:1;max-width:760px;margin:auto;padding:34px 18px 60px;text-align:center}
+.pill{display:inline-block;border:1px solid #f1c2d0;border-radius:99px;padding:8px 14px;letter-spacing:2px;text-transform:uppercase;font:10px Arial,sans-serif;color:#b66b82;background:#ffffff9c}
+h1{font-size:clamp(43px,10vw,74px);line-height:1.02;font-weight:normal;color:var(--deep);margin:22px 0 10px}
+h1 em{color:#dc829b}
+.lead{font:15px/1.8 Arial,sans-serif;color:#8d6573;max-width:500px;margin:0 auto}
+.scene{height:310px;display:grid;place-items:center;position:relative;margin:10px auto 0}
+.glow{position:absolute;width:230px;height:170px;background:#ffc5d6;filter:blur(55px);opacity:.6;border-radius:50%}
+.gift-button{position:relative;width:190px;height:190px;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 17px 15px #b65b7930);animation:bob 2.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.boxbase{position:absolute;left:17px;right:17px;bottom:18px;height:112px;border-radius:9px 9px 16px 16px;background:linear-gradient(110deg,#d94f79,#f28eaa 55%,#d94f79);border:2px solid #d65c80}
+.boxbase:before{content:"";position:absolute;left:50%;transform:translateX(-50%);height:100%;width:27px;background:#ffe7a6}
+.lid{position:absolute;left:8px;right:8px;top:42px;height:35px;border-radius:8px;background:linear-gradient(100deg,#ef86a2,#ffb6c9,#e66e91);border:2px solid #d65c80;transform-origin:20% 90%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.lid:before{content:"";position:absolute;left:50%;transform:translateX(-50%);height:100%;width:27px;background:#ffe7a6}
+.bow{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:80px;height:42px}
+.bow:before,.bow:after{content:"";position:absolute;width:39px;height:29px;border:8px solid #ffe7a6;border-radius:80% 80% 15% 80%;top:3px}
+.bow:before{right:38px;transform:rotate(25deg)}.bow:after{left:38px;transform:scaleX(-1) rotate(25deg)}
+.knot{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:18px;height:18px;background:#ffe7a6;border-radius:50%}
+.gift-button.open{animation:none}.gift-button.open .lid{transform:translate(-12px,-75px) rotate(-25deg)}
+.gift-button.open .boxbase{animation:boxpop .55s ease}
+@keyframes boxpop{50%{transform:scale(1.08)}}
+.tap{font:12px Arial,sans-serif;letter-spacing:1.5px;color:#b66b82;margin-top:-5px}
+.card{background:#ffffffd1;border:1px solid #f2cfda;border-radius:26px;padding:27px 23px;margin:22px 0;box-shadow:0 14px 40px #a94b6810;backdrop-filter:blur(7px)}
+.card h2{font-weight:normal;color:var(--deep);font-size:29px;margin:0 0 12px}
+.card p{font:15px/1.95 Arial,sans-serif;color:#805c6a;margin:9px auto;max-width:570px}
+.reveal{display:none;animation:appear .8s ease both}.reveal.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(25px) scale(.97)}to{opacity:1;transform:none}}
+.gift-inside{font-size:55px;animation:heartBeat 1.3s infinite}
+@keyframes heartBeat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}}
+.wish-list{list-style:none;padding:0;margin:17px auto 0;max-width:540px;text-align:left}
+.wish-list li{font:14px/1.8 Arial,sans-serif;color:#805c6a;padding:9px 8px;border-bottom:1px solid #f5dce4}
+.wish-list li:last-child{border:0}
+.wish-list span{margin-right:9px}
+.apology{background:linear-gradient(145deg,#fff8fa,#fffdf9);border-color:#efc8d5}
+.apology .small{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#bb8293}
+.memories{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.slot{height:155px;border:1.5px dashed #e6a7b9;border-radius:17px;background:#fff5f7;display:grid;place-items:center;color:#b36d83;font:13px Arial,sans-serif;padding:12px}
+footer{padding:25px 10px 0;font:13px/1.8 Arial,sans-serif;color:#a87585}
+.burst{position:fixed;z-index:4;pointer-events:none;font-size:22px;animation:burst 1.8s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(200deg) scale(.2);opacity:0}}
+@media(max-width:480px){.scene{height:280px}.gift-button{transform:scale(.9)}.memories{grid-template-columns:1fr 1fr}.slot{height:125px}.card{padding:23px 17px}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<div class="wrap">
+ <div class="pill">A little Christmas magic, made with love ✨</div>
+ <h1>Merry Christmas,<br><em>Poonam</em> 🎄</h1>
+ <p class="lead">I have a little gift for you. Tap the present and open the wishes, a letter, and something I wanted to say from my heart.</p>
+ <div class="scene">
+  <div class="glow"></div>
+  <button class="gift-button" id="gift" aria-label="Open your Christmas gift" onclick="openGift()">
+   <div class="bow"></div><div class="knot"></div><div class="lid"></div><div class="boxbase"></div>
+  </button>
+ </div>
+ <div class="tap" id="tap">TAP THE GIFT TO OPEN 🎁</div>
+
+ <section class="card reveal" id="surprise">
+  <div class="gift-inside">💝</div>
+  <h2>Your little Christmas surprise</h2>
+  <p>Surprise! ❤️ I wish I could wrap up a whole world of happiness and place it inside this little gift for you.</p>
+  <p>Until I can do that, here's a small reminder: you are precious, appreciated, and deserving of beautiful things. I hope this page brings a smile to your face.</p>
+ </section>
+
+ <section class="card reveal" id="wishes">
+  <h2>My Christmas wishes for you 🌟</h2>
+  <p>From my heart, I wish you…</p>
+  <ul class="wish-list">
+   <li><span>🎄</span> A Christmas filled with warmth, laughter, and lovely memories.</li>
+   <li><span>🕊️</span> Peace in your heart and calm on the days that feel difficult.</li>
+   <li><span>🌷</span> The courage to follow your dreams and the happiness of seeing them come true.</li>
+   <li><span>✨</span> Little reasons to smile, even on ordinary days.</li>
+   <li><span>💗</span> Good health, genuine love, and all the kindness you deserve.</li>
+  </ul>
+  <p style="margin-top:18px">Merry Christmas, Poonam. May the coming year be gentle and beautiful to you. ❤️</p>
+ </section>
+
+ <section class="card reveal" id="sorry">
+  <div class="small">Something I want to say honestly</div>
+  <h2>I'm sorry, Poonam. ❤️</h2>
+  <p>I know there have been moments when my words or actions may have hurt you, and I'm genuinely sorry for that. I never want you to feel that your feelings don't matter or that I'm not listening to you.</p>
+  <p>Sometimes I try too hard to explain myself instead of first understanding how you feel. I realise that, and I want to work on listening better, being more patient, and showing you through my actions that I care.</p>
+  <p>I'm not writing this to make you forget anything or to expect an instant response or forgiveness. I just wanted to acknowledge my part and say that your feelings matter to me. I'm sorry for the times I made things harder instead of making them better.</p>
+  <p>Thank you for the good moments and for being honest with me. I hope, with time, I can do better. ❤️</p>
+ </section>
+
+ <section class="card reveal" id="letter">
+  <h2>A little letter for you 💌</h2>
+  <p>Hey Poonam,</p>
+  <p>Among all the things this year brought, I'm grateful for the moments I've shared with you. I don't need a perfect Christmas; I just hope your day feels warm, happy, and special.</p>
+  <p>Take care of yourself, keep smiling, and never forget that you matter. I hope life gives you many beautiful reasons to be happy.</p>
+  <p>With love. ❤️</p>
+ </section>
+
+ <section class="card">
+  <h2>Our little memory corner 📸</h2>
+  <p>You can add your favourite pictures here to make this page even more personal.</p>
+  <div class="memories">
+   <div class="slot">📷 Add your favourite photo</div>
+   <div class="slot">💗 Add a special memory</div>
+  </div>
+ </section>
+ <footer>Made especially for you, Poonam.<br>May your Christmas be full of love and light. <span style="color:#df6f90">♥</span></footer>
+</div>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<48;i++){let s=document.createElement('span');s.className='snow';s.textContent=Math.random()>.45?'❄':'✧';s.style.left=Math.random()*100+'%';s.style.animationDuration=(7+Math.random()*10)+'s';s.style.animationDelay=(-Math.random()*15)+'s';s.style.opacity=.3+Math.random()*.7;s.style.fontSize=(9+Math.random()*13)+'px';sky.appendChild(s)}
+for(let i=0;i<17;i++){let t=document.createElement('span');t.className='twinkle';t.textContent='✦';t.style.left=Math.random()*100+'%';t.style.top=Math.random()*95+'%';t.style.animationDelay=Math.random()*2+'s';document.body.appendChild(t)}
+function openGift(){const g=document.getElementById('gift');if(g.classList.contains('open'))return;g.classList.add('open');document.getElementById('tap').textContent='A LITTLE SOMETHING JUST FOR YOU ✨';setTimeout(()=>{['surprise','wishes','sorry','letter'].forEach(id=>document.getElementById(id).classList.add('show'));document.getElementById('surprise').scrollIntoView({behavior:'smooth',block:'center'});confetti()},450)}
+function confetti(){const bits=['💗','✨','🎀','❄','💕','⭐'];for(let i=0;i<36;i++){let b=document.createElement('span');b.className='burst';b.textContent=bits[Math.floor(Math.random()*bits.length)];b.style.left='50%';b.style.top='42%';b.style.setProperty('--x',(Math.random()*560-280)+'px');b.style.setProperty('--y',(Math.random()*520-260)+'px');document.body.appendChild(b);setTimeout(()=>b.remove(),1900)}}
+</script>
+</body>
+</html>
